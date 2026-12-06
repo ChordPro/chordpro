@@ -1,5 +1,42 @@
 # Release info
 
+## 6.110
+
+Released: 2026-12-06
+
+
+### Highlights
+
+* The `{columns}` directive is now effective from the point where it is used. It can be specified multiple times in a song to achieve different column settings for different parts of the song.
+* In the GUI you can now select whether you want to preview with PDF (default; slow but accurate) or HTML (fast but limited). There is also an experimental support for live preview.
+
+### Other Changes
+
+* Config 'lyricsonly' now sets `meta.lyricsonly` as well.
+* Command line option `--lyrics-only` is now equivalent to `--config=lyricsonly`.
+* Command line option `--convert-config-json` is similar to `--convert-config` but will produce strict JSON formatted output.
+* In the GUI you can now insert sharp and flat symbols using the Insert menu.
+* Update abc2svg to 1.23.7 (2026-11-08).
+
+### Known Issues
+
+* The first HTML preview may occasionally say that it cannot open the preview file. Just try again.
+* (Linux only) The built-in PDF preview may sometimes look garbeled. In the preview window, change 'Page Width' to 'Page Fit' to fix it.
+* When switching columns in a song, some images produced by delegates (e.g. ABC) may come out too small. You can avoid this by adding `{columns:1}` at the end of your song.
+
+### Bug Fixes
+
+* Saving a song in the GUI no longer discards the Undo history. This requires wxPerl >= 3.
+* Fix issue #668 (Wrong B7 fingering).
+* Fix issue #711 (use x instead of hyphens for a2crd chords).
+* Dalai Felinto fixed issue #683 (pdf.diagrams.fingers = false). Thanks!
+* Fix occasional crash on first HTML preview. 
+
+### Social and support
+
+[User community](https://groups.io/g/ChordPro) for feedback and help.  
+Please use the [issue tracker](https://github.com/ChordPro/chordpro/issues) for bugs reports.
+
 ## 6.101
 
 Released: 2026-04-30
@@ -8,11 +45,6 @@ Released: 2026-04-30
 * Eliminate warning when running without DISPLAY.
 * Default PDF info 'title' to songbook title, if any. As suggested by CodeShakingSheep.
 * Fix undefined subroutine crash when using `--text-font` et al.
-
-### Social and support
-
-[User community](https://groups.io/g/ChordPro) for feedback and help.  
-Please use the [issue tracker](https://github.com/ChordPro/chordpro/issues) for bugs reports.
 
 ## 6.100.0
 
