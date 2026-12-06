@@ -235,20 +235,8 @@ rrjson :
 
 ABCDEST    = ${RES}/abc/abc2svg
 
-# 1.22.14
-ABCKIT     = abc2svg-be8faee2b4
-
-# 1.22.18 + Fix for grid widths.
-ABCKIT     = abc2svg-fca05cd348
-
-# 1.22.18 + 'lm' and 'width' for grids
-ABCKIT     = abc2svg-9b12853f66
-
-# 1.22.34
-ABCKIT     = abc2svg-9e4ccff7c9
-
-# 1.23.1
-ABCKIT     = abc2svg-ab567530ba
+# 1.23.7
+ABCKIT     = abc2svg-e035e7f60c
 
 .PHONY: abc
 
