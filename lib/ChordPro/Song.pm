@@ -135,11 +135,6 @@ sub upd_config {
     $decapo    = $config->{settings}->{decapo};
     $lineinfo  = $config->{settings}->{lineinfo};
     $intervals = @{ $config->{notes}->{sharp} };
-    # TEMPORARY: DISABLE sections FOR THIS RELEASE.
-    my $locked = $config->is_locked;
-    $config->unlock if $locked;
-    $config->{sections} = {};
-    $config->lock if $locked;;
 }
 
 sub is_gridstrum($) {
