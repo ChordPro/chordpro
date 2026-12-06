@@ -135,6 +135,11 @@ sub upd_config {
     $decapo    = $config->{settings}->{decapo};
     $lineinfo  = $config->{settings}->{lineinfo};
     $intervals = @{ $config->{notes}->{sharp} };
+    # TEMPORARY: DISABLE sections FOR THIS RELEASE.
+    my $locked = $config->is_locked;
+    $config->unlock if $locked;
+    $config->{sections} = {};
+    $config->lock if $locked;;
 }
 
 sub is_gridstrum($) {
@@ -818,7 +823,8 @@ sub parse_song {
 			$section_postamble = [];
 		    }
 		}
-		elsif ( $dd->{name} eq "recall" ) {
+		# TEMPORARY: DISABLE sections FOR THIS RELEASE.
+		elsif ( 0 and $dd->{name} eq "recall" ) {
 		    my $kv = parse_kv( $dd->{arg}, "section" );
 		    my $ctx = $kv->{section};
 		    if ( $kv->{label} ) {
