@@ -323,22 +323,22 @@ sub OnWebViewError {
     my $url = $event->GetURL;
 
     my $errormap =
-      { wxWEBVIEW_NAV_ERR_CONNECTION()	    => 'wxWEB_NAV_ERR_CONNECTION',
-	wxWEBVIEW_NAV_ERR_CERTIFICATE()	    => 'wxWEB_NAV_ERR_CERTIFICATE',
-	wxWEBVIEW_NAV_ERR_AUTH()	    => 'wxWEB_NAV_ERR_AUTH',
-	wxWEBVIEW_NAV_ERR_SECURITY()	    => 'wxWEB_NAV_ERR_SECURITY',
-	wxWEBVIEW_NAV_ERR_NOT_FOUND()	    => 'wxWEB_NAV_ERR_NOT_FOUND',
-	wxWEBVIEW_NAV_ERR_REQUEST()	    => 'wxWEB_NAV_ERR_REQUEST',
-	wxWEBVIEW_NAV_ERR_USER_CANCELLED()  => 'wxWEB_NAV_ERR_USER_CANCELLED',
-	wxWEBVIEW_NAV_ERR_OTHER()	    => 'wxWEB_NAV_ERR_OTHER',
+      { Wx::wxWEBVIEW_NAV_ERR_CONNECTION()     => 'wxWEB_NAV_ERR_CONNECTION',
+	Wx::wxWEBVIEW_NAV_ERR_CERTIFICATE()    => 'wxWEB_NAV_ERR_CERTIFICATE',
+	Wx::wxWEBVIEW_NAV_ERR_AUTH()	       => 'wxWEB_NAV_ERR_AUTH',
+	Wx::wxWEBVIEW_NAV_ERR_SECURITY()       => 'wxWEB_NAV_ERR_SECURITY',
+	Wx::wxWEBVIEW_NAV_ERR_NOT_FOUND()      => 'wxWEB_NAV_ERR_NOT_FOUND',
+	Wx::wxWEBVIEW_NAV_ERR_REQUEST()	       => 'wxWEB_NAV_ERR_REQUEST',
+	Wx::wxWEBVIEW_NAV_ERR_USER_CANCELLED() => 'wxWEB_NAV_ERR_USER_CANCELLED',
+	Wx::wxWEBVIEW_NAV_ERR_OTHER()	       => 'wxWEB_NAV_ERR_OTHER',
       };
 
     my $errorid = $event->GetInt;
-    my $errname = exists( $errormap->{$errorid} ) ? $errormap->{$errorid} : '<UNKNOWN ID>';
+    my $errname = exists( $errormap->{$errorid} ) ? $errormap->{$errorid} : "<ID $errorid>";
 
     $self->log( 'E',
 		sprintf( 'Getting %s Webview reports the following error code and string : %s : %s',
-			 $url, $errname, $errorstring ) );
+		 	 $url, $errname, $errorstring ) );
 }
 
 sub _makeurl {
