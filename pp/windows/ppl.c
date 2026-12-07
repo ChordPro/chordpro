@@ -15,7 +15,11 @@
 static const char pathreplace[] = ".pl";
 
 // search string for Perl DLL
+#ifdef PERLDLL
+static const char dllsearch[] = PERLDLL;
+#else
 static const char dllsearch[] = "perl5*.dll";
+#endif
 
 // act like the original "perl.exe" if our name is "perl.exe" (case sensitive!)
 static const char perlexe[] = "perl.exe"; // set to "\0" to disable

@@ -79,7 +79,7 @@ copy_coredll :
 # Portable Perl Loaders
 
 PFX := "\"script\\\""
-CC := gcc -Wall -Wstrict-prototypes -O2 -s -mms-bitfields -fwrapv -DSCRIPTPREFIX=${PFX}
+CC := gcc -Wall -Wstrict-prototypes -O2 -s -mms-bitfields -fwrapv -DSCRIPTPREFIX=${PFX} -DPERLDLL="\"${PERL}.dll\""
 
 .PHONY :: loaders
 loaders : ${DEST}\wxchordpro.exe ${DEST}\chordpro.exe

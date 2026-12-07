@@ -1,3 +1,8 @@
+6.110.1 2026-12-07
+
+    - Fix startup problem on Windows after upgrading from an older
+      ChordPro version.
+
 6.110 2026-12-06
 
     !Highlights
