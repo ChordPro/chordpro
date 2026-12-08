@@ -24,7 +24,7 @@ env:
 
   # Alien::wxWidgets and wxPerl
   AWV: 0.72
-  WXP: 3.009
+  WXP: 3.011
 
 jobs:
 
