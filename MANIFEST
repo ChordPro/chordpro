@@ -142,6 +142,7 @@ lib/ChordPro/res/abc/abc2svg/tunhd-1.js
 lib/ChordPro/res/abc/abc2svg/wps-1.js
 lib/ChordPro/res/abc/chordproabc.js
 lib/ChordPro/res/abc/cmd.js
+lib/ChordPro/res/abc/hooks.js
 lib/ChordPro/res/config/brandtroemer.json
 lib/ChordPro/res/config/chordii.json
 lib/ChordPro/res/config/chordpro.json
