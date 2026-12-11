@@ -1622,7 +1622,8 @@ sub directive {
 	undef $cctag;
 
 	if ( $in_context eq "grid"
-	     || ( $in_context eq "grille" && !exists $config->{delegates}->{$in_context} ) ) {
+	     # TEMPORARY: DISABLE grille FOR THIS RELEASE.
+	     || ( $in_context eq " grille" && !exists $config->{delegates}->{$in_context} ) ) {
 	    $cctag = $in_context;
 	    my $kv = parse_kv( $arg, "shape" );
 	    my $shape = $kv->{shape} // "";
