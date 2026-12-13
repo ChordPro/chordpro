@@ -45,7 +45,7 @@ eval {
 ++$test; use_ok( "String::Interpolate::Named", 1.060 );
 ++$test; use_ok( "File::HomeDir", 1.004 );
 ++$test; use_ok( "File::LoadLines", 1.047 );
-++$test; use_ok( "SVGPDF", 0.080 );
+++$test; use_ok( "SVGPDF", 1.001 );
 ++$test; use_ok( "Image::Info", 1.41 );
 ++$test; use_ok( "List::Util", 1.33 );
 ++$test; use_ok( "Storable", 3.08 );

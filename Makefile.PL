@@ -18,7 +18,7 @@ my $mv =
   { 'File::LoadLines'		   => 1.047,
     'HarfBuzz::Shaper'		   => 0.026, # Text::Layout
     'String::Interpolate::Named'   => 1.060,
-     # 'SVGPDF'			   => 0.089,
+     # 'SVGPDF'			   => 1.001,
     'Text::Layout'		   => 0.045,
 
     'Data::Printer'		   => 1.001001,
