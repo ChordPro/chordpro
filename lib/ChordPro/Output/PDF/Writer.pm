@@ -991,7 +991,11 @@ sub init_pangofont {
 	$font->{fd}->set_shaping( $font->{fd}->get_shaping || $font->{shaping}//0);
 	$font->{size} = $font->{fd}->get_size if $font->{fd}->get_size;
 	1;
-    } or return;
+    };
+    if ( $@ ) {
+	warn($@) if $config->{debug}->{fonts};
+	return;
+    }
     $font->{fd};
 }
 
@@ -1009,6 +1013,10 @@ sub init_filefont {
 	$t->{_ff} = $ff;
 	$font->{fd} = $t;
     };
+    if ( $@ ) {
+	warn($@) if $config->{debug}->{fonts};
+	return;
+    }
     $font->{fd};
 }
 
@@ -1026,6 +1034,10 @@ sub init_corefont {
 	$font->{fd}->get_font($self->{layout}); # force load
 	$font->{_ff} = $ff;
     };
+    if ( $@ ) {
+	warn($@) if $config->{debug}->{fonts};
+	return;
+    }
     $font->{fd};
 }
 
