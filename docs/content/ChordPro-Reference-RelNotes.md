@@ -1,5 +1,22 @@
 # Release info
 
+## 6.111.0
+
+Released: 2026-12-13
+
+* Emergency fix for ABC rendering. Upgrade embedded SVGPDF to 1.001.
+
+### Social and support
+
+[User community](https://groups.io/g/ChordPro) for feedback and help.  
+Please use the [issue tracker](https://github.com/ChordPro/chordpro/issues) for bugs reports.
+
+## 6.110.1
+
+Released: 2026-12-07
+
+* Fix startup problem on Windows after upgrading from an older ChordPro version.
+
 ## 6.110
 
 Released: 2026-12-06
@@ -31,11 +48,6 @@ Released: 2026-12-06
 * Fix issue #711 (use x instead of hyphens for a2crd chords).
 * Dalai Felinto fixed issue #683 (pdf.diagrams.fingers = false). Thanks!
 * Fix occasional crash on first HTML preview. 
-
-### Social and support
-
-[User community](https://groups.io/g/ChordPro) for feedback and help.  
-Please use the [issue tracker](https://github.com/ChordPro/chordpro/issues) for bugs reports.
 
 ## 6.101
 

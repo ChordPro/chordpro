@@ -203,7 +203,6 @@ _akit1 :
 
 _akit_startvm :
 	-VBoxManage startvm ${LTSVM} --type headless
-	ssh ${LTSHOST} sudo ntpdate -t 60 -b ntp.squirrel.nl
 
 _akit_stopvm :
 	VBoxManage controlvm ${LTSVM} poweroff
