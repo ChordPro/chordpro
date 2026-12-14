@@ -79,7 +79,7 @@ jobs:
       # Release version of Net::SSLeay no longer builds. Use beta.
       - name: Install SSLeay, ExtUtils::XSpp
         run: |
-          cpanm Net::SSLeay --notest
+          cpanm CHRISN/Net-SSLeay-1.97_01.tar.gz
           cpanm ExtUtils::XSpp --notest
 
       - name: Install Alien::wxWidgets
