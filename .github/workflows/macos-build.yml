@@ -111,6 +111,7 @@ jobs:
         run: |
           prove -l t
           perl script/chordpro.pl --about
+          perl script/chordpro.pl -X --cfg=musejazz -o x.pdf lib/ChordPro/res/examples/mollymalone.cho
 
       - name: Build DMG
         run: make -C pp/macos WEBP=1
