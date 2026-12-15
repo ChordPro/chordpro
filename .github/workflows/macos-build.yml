@@ -30,14 +30,16 @@ jobs:
 
  macOS:
     # macOS 15-intel
+    # Note we skip the intel build since that is running into all
+    # kinds of build problems (Apple and GitHub stopped support of Intel).
     # macOS latest  = Apple Silicon (ARM)
     strategy:
       fail-fast: false
       matrix:
         include:
-          - platform_name: macos-intel
-            os: macos-15-intel
-            arch: INTEL
+#         - platform_name: macos-intel
+#           os: macos-15-intel
+#           arch: INTEL
           - platform_name: macos-arm
             os: macos-latest
             arch: ARM
@@ -74,6 +76,7 @@ jobs:
 
       - run: wx-config --version
 
+      # Release version of Net::SSLeay no longer builds. Use beta.
       - name: Install SSLeay, ExtUtils::XSpp
         run: |
           cpanm Net::SSLeay --notest
