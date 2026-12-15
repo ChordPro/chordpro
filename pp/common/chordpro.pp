@@ -10,15 +10,6 @@
 # Since not all modules are statically required, enumerate.
 --module=ChordPro_Bundle
 
-# Same for PDF::API2 and Font::TTF.
-# By explicitly including the main module we are pretty sure the
-# package is actually installed and available.
-# PAR::Packer has the nasty habit to silently ignore missing modules.
---module=PDF::API2
---module=Font::TTF
---module=PDF_API2_Bundle
---module=SVGPDF
-
 # Same for PerlIO
 --module=PerlIO
 --module=PerlIO::encoding
@@ -28,8 +19,6 @@
 --module=Ref::Util::XS
 
 # Same for Text::Layout
---module=Text::Layout
---module=Text_Layout_Bundle
 --module=HarfBuzz::Shaper
 
 # Same for String::Interpolate::Named

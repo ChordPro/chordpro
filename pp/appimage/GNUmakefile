@@ -18,10 +18,13 @@ default : appimage
 
 # PAR Packer.
 
-chordpro : chordpro.pp ${COMMON}/chordpro.pp
+chordpro : chordpro.pp ${COMMON}/chordpro.pp ChordPro_Bundle.pm
 	${PP} --output=chordpro @chordpro.pp ${SCRIPT}/chordpro.pl
 
-wxchordpro : wxchordpro.pp ${COMMON}/chordpro.pp ${COMMON}/wxchordpro.pp
+ChordPro_Bundle.pm : ${COMMON}/make_bundle.pl
+	perl $< --output $@
+
+wxchordpro : wxchordpro.pp ${COMMON}/chordpro.pp ${COMMON}/wxchordpro.pp ChordPro_Bundle.pm
 	${PP} --output=wxchordpro @wxchordpro.pp ${SCRIPT}/wxchordpro.pl
 
 wxchordpro.pp : ../common/libtool.pl

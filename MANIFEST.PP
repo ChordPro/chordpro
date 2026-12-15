@@ -1,11 +1,9 @@
 lib/ChordPro/Config/Data.pm
 pp/README
-pp/common/ChordPro_Bundle.pm
 pp/common/PAR/Filter/Null.pm
-pp/common/PDF_API2_Bundle.pm
-pp/common/Text_Layout_Bundle.pm
 pp/common/chordpro.pp
 pp/common/libtool.pl
+pp/common/make_bundle.pl
 pp/common/wxchordpro.pp
 pp/linux/ppl.c
 pp/macos/chordpro-dmg.icns

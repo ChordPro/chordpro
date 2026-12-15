@@ -21,14 +21,17 @@ chordpro : chordpro.exe
 wxchordpro : wxchordpro.exe
 
 # PAR_VERBATIM=1 prevents POD filtering. ChordPro/Config.pm needs POD!
-chordpro.exe : chordpro.pp
+chordpro.exe : chordpro.pp ChordPro_Bundle.pm
 	${PP} --output=chordpro.exe @chordpro.pp ${SCRIPT}/chordpro.pl
+
+ChordPro_Bundle.pm : ${COMMON}/make_bundle.pl
+	perl $< --output $@
 
 # For wxWidgets, explicit libraries are specified in wxchordpro.pp and the
 # PATH must be set accordingly.
 # To set PATH from the makefile, we need .ONESHELL pseudo target above.
 
-wxchordpro.exe : chordpro.pp wxchordpro.pp ${COMMON}/chordpro.pp ${COMMON}/wxchordpro.pp
+wxchordpro.exe : chordpro.pp wxchordpro.pp ${COMMON}/chordpro.pp ${COMMON}/wxchordpro.pp ChordPro_Bundle.pm
 	${PP} --output=wxchordpro.exe @wxchordpro.pp ${SCRIPT}/wxchordpro.pl
 
 wxchordpro.pp : ../common/libtool.pl

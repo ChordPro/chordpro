@@ -20,10 +20,13 @@ default : dmg
 
 # PAR Packer.
 
-chordpro : chordpro.pp ${COMMON}/chordpro.pp
+chordpro : chordpro.pp ${COMMON}/chordpro.pp ChordPro_Bundle.pm
 	${PP} --output=chordpro @chordpro.pp ${SCRIPT}/chordpro.pl
 
-wxchordpro : chordpro.pp ${COMMON}/chordpro.pp ${COMMON}/wxchordpro.pp
+ChordPro_Bundle.pm : ${COMMON}/make_bundle.pl
+	perl $< --output $@
+
+wxchordpro : chordpro.pp ${COMMON}/chordpro.pp ${COMMON}/wxchordpro.pp ChordPro_Bundle.pm
 ifeq (${WEBP},0)
 	perl libtool.pl --pp=wxchordpro.pp
 else
