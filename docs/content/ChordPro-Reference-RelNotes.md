@@ -1,15 +1,21 @@
 # Release info
 
-## 6.111.0
+## 6.111.1
 
-Released: 2026-12-13
+Released: 2026-12-15
 
-* Emergency fix for ABC rendering. Upgrade embedded SVGPDF to 1.001.
+* Emergency fix for macOS ARM missing Font::TTF modules.
 
 ### Social and support
 
 [User community](https://groups.io/g/ChordPro) for feedback and help.  
 Please use the [issue tracker](https://github.com/ChordPro/chordpro/issues) for bugs reports.
+
+## 6.111.0
+
+Released: 2026-12-13
+
+* Emergency fix for ABC rendering. Upgrade embedded SVGPDF to 1.001.
 
 ## 6.110.1
 

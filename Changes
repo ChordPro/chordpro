@@ -1,3 +1,7 @@
+6.111.1 2026-12-15
+
+    - Emergency fix for macOS ARM missing Font::TTF modules.
+
 6.111.0 2026-12-13
 
     - Emergency fix for ABC rendering. Upgrade embedded SVGPDF to 1.001.
