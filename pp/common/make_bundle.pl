@@ -5,8 +5,8 @@
 # Author          : Johan Vromans
 # Last Modified By: Johan Vromans
 # Created         : Tue Dec 15 09:15:55 2026
-# Last Modified On: Tue Dec 15 10:30:13 2026
-# Update Count    : 29
+# Last Modified On: Tue Dec 15 20:12:27 2026
+# Update Count    : 30
 # Status          : Unknown, Use with caution!
 
 ################ Common stuff ################
@@ -53,7 +53,7 @@ if ( $output && $output ne "-" ) {
 use Cwd;
 use File::Find;
 
-use lib './../CPAN';
+use lib '../../CPAN';
 use lib '../../lib';
 use lib '../../lib/ChordPro/lib';
 
