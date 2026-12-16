@@ -138,7 +138,7 @@ else {
 	@aux = qw( jpeg libpng16 tiff lzma zstd pcre2-32 );
     }
     else {
-	@aux = qw( deflate jbig jpeg libpng16.so.16 SDL2-2.0 tiff Lerc );
+	@aux = qw( deflate jbig jpeg libpng16.so.16 SDL2-2.0 tiff );
     }
 
     if ( Alien::wxWidgets->version >= 3.003 ) {
