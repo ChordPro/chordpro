@@ -18,10 +18,15 @@ EXTERN_C void xs_init(pTHX);
 
 static char selfpath[PATH_MAX];	/* /foo/bar */
 
+extern char **environ;
+
 int main( int argc, char **argv, char **env ) {
 
   // Make ourselves known.
   putenv( (char*)"PPL_PACKAGED=1.00" );
+
+  // Get the updated env.
+  env = environ;
 
   /* Assuming the program binary   /foo/bar/blech */
   char scriptname[PATH_MAX];	/* blech */

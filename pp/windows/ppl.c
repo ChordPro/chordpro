@@ -48,6 +48,8 @@ char* toUTF8( const wchar_t* src,
 	      );
 #endif
 
+extern char **environ;
+
 // Main.
 int main( int argc, char **argv, char **env ) {
 
@@ -71,6 +73,9 @@ int main( int argc, char **argv, char **env ) {
   putenv( "PPL_PACKAGED=1.00" );
   
 #endif
+
+  // Get the updated env.
+  env = environ;
 
   // to construct script path from exe path
   char scriptpath[PATHBUFLEN];
