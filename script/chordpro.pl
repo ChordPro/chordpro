@@ -4,8 +4,8 @@
 
 # Author          : Johan Vromans
 # Created On      : Fri Jul  9 14:32:34 2010
-# Last Modified On: Wed Sep 17 12:15:22 2025
-# Update Count    : 315
+# Last Modified On: Sat Dec 19 13:41:41 2026
+# Update Count    : 320
 # Status          : Unknown, Use with caution!
 
 ################ Common stuff ################
@@ -41,6 +41,9 @@ use strict;
 use warnings;
 
 use FindBin;
+
+# PPL packaging bypasses a part of the exit flush.
+$| = 1 if $ENV{PPL_PACKAGED};
 
 # @INC construction...
 # Standard paths are lib and lib/ChordPro/lib relative to the parent
