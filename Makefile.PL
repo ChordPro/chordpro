@@ -24,6 +24,7 @@ my $mv =
     'Data::Printer'		   => 1.001001,
     'File::Copy'		   => 2.32, # Core
     'File::HomeDir'		   => 1.004,
+    'File::Path'		   => 2.18,
     'IPC::Run3'			   => 0.049,
     'Image::Info'		   => 1.41,
     'JSON::XS'			   => 4.03,
