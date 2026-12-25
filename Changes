@@ -1,5 +1,10 @@
 0.000
 
+    - Image source in <img> may now be a filename or URL. If the
+      source is a filename without path, it is (also) looked up in the
+      images folder of the ChordPro config. For anything else, use id
+      instead of src.
+
     - (Wx) If no config folder was found, create one. Fixes #723.
 
     - Fix issue #724.

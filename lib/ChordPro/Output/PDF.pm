@@ -902,6 +902,8 @@ use Object::Pad;
 class TextLayoutImageElement :isa(Text::Layout::PDFAPI2::ImageElement);
 
 use Carp;
+use ChordPro::Paths;
+use ChordPro::Utils;
 
 use Text::ParseWords qw( shellwords );
 
@@ -1029,6 +1031,22 @@ method getimage ($fragment) {
 		$xo = $p->diagram_xo($info);
 	    }
 	}
+	elsif ( my $uri = $fragment->{src} ) {
+	    # Do not affect URIs and base64 data strings.
+	    if ( $uri !~ /^(data:|\w+:\/\/)/ ) {
+		my $t = CP->findres( $uri, class => "images" );
+		$uri = $t if $t;
+		$uri = expand_tilde($uri);
+	    }
+	    if ( $uri ) {
+		$fragment->{src} = $uri;
+	    }
+	    else {
+		warn("No image for ", $fragment->{src}, "\n");
+		$xo = alert( $fragment->{size} );
+	    }
+	}
+
 	$xo // $self->SUPER::getimage($fragment) // alert( $fragment->{size} );
     };
 }
