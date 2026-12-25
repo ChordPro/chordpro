@@ -69,11 +69,12 @@ sub configurator {
 
     # Chord grid width.
     if ( $options->{'chord-grid-size'} ) {
+	ChordPro::Chords::assert_tuning();
 	# Note that this is legacy, so for the chord diagrams only,
 	$pdf->{diagrams}->{width} =
 	  $pdf->{diagrams}->{height} =
 	    $options->{'chord-grid-size'} /
-	      @{ $cfg->{notes}->{sharp} };
+	    (ChordPro::Chords::strings()-1);
     }
 
     # Map papersize name to [ width, height ].
