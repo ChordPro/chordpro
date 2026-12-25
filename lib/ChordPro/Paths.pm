@@ -96,11 +96,6 @@ BUILD {
 	last if $configdir;
     }
 
-    # If no config was found, create preferred one.
-    unless ( $configdir ) {
-	use File::Path qw(make_path);
-	make_path($try[0]) and $configdir = $configs->{userconfig} = $try[0];
-    }
     warn("Paths: configdir = ", $configdir // "<undef>", "\n") if $self->debug;
 
     for ( $self->normalize(".$app_lc.json"),

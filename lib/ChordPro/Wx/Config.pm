@@ -174,7 +174,9 @@ sub Setup( $class, $options ) {
     }
     else {
 	my $file;
-	if ( $ENV{XDG_CONFIG_HOME} && fs_test( d => $ENV{XDG_CONFIG_HOME} ) ) {
+	if ( $ENV{XDG_CONFIG_HOME} && $ENV{XDG_CONFIG_HOME} ne "" ) {
+	    mkdir("$ENV{XDG_CONFIG_HOME}");
+	    mkdir("$ENV{XDG_CONFIG_HOME}/wxchordpro");
 	    $file =
 	      $ENV{XDG_CONFIG_HOME} . "/wxchordpro/wxchordpro";
 	}

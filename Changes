@@ -1,6 +1,6 @@
 0.000
 
-    - If no config folder was found, create preferred one. Fixes #723.
+    - (Wx) If no config folder was found, create one. Fixes #723.
 
 6.111.1 2026-12-15
 
