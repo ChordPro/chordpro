@@ -2,6 +2,8 @@
 
     - (Wx) If no config folder was found, create one. Fixes #723.
 
+    - Fix issue #724.
+
 6.111.1 2026-12-15
 
     - Emergency fix for macOS ARM missing Font::TTF modules.

@@ -73,7 +73,7 @@ sub configurator {
 	$pdf->{diagrams}->{width} =
 	  $pdf->{diagrams}->{height} =
 	    $options->{'chord-grid-size'} /
-	      @{ $config->{notes}->{sharps} };
+	      @{ $cfg->{notes}->{sharp} };
     }
 
     # Map papersize name to [ width, height ].
