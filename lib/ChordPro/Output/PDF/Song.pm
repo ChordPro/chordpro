@@ -11,6 +11,7 @@ our $options;
 package ChordPro::Output::PDF::Song;
 
 use Storable qw(dclone);
+use Scalar::Util qw(weaken);
 use Ref::Util qw(is_hashref is_arrayref is_coderef);
 use ChordPro::Utils qw(is_number is_image);
 use Carp;
@@ -120,7 +121,10 @@ sub generate_song {
     refresh_settings();
 
     my $ps = $::config->clone->{pdf};
+    # $ps and $pr refer to each other. Weaken the back reference,
+    # otherwise neither is ever freed.
     $ps->{pr} = $pr;
+    weaken( $ps->{pr} );
     $pr->{ps} = $ps;
     $ps->{_s} = $s;
     $pr->{_df} = {};
@@ -149,7 +153,6 @@ sub generate_song {
     }
     $dctl->{show} = $s->{settings}->{diagrampos}
       if defined $s->{settings}->{diagrampos};
-    $ps->{dd} = $dd;
     my $sb = $s->{body};
 
     # set_columns needs these, set provisional values.
