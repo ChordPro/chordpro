@@ -243,6 +243,7 @@ sub set_tuning ( $cfg ) {
     # Get ordinals for tuning.
     my $p = ChordPro::Chords::Parser->get_parser("common");
     $t_oct = scalar( @{$p->{ns_canon}} );
+    @t_ord = ();
     for ( @tuning ) {
 	return "Invalid tuning (should be note + octave): $_"
 	  unless /(^.*?)(\d+)$/;	# split off octave
