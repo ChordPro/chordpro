@@ -435,6 +435,8 @@ sub add_config_chord ( $def ) {
 	    }
 	}
 	Carp::confess(::dump($parser)) unless $parser->{target};
+	# Redefining a chord must not list it again.
+	push( @chordnames, $name ) unless exists $config_chords{$name};
 	$config_chords{$name} = bless
 	  { origin  => "config",
 	    system  => $parser->{system},
@@ -446,7 +448,6 @@ sub add_config_chord ( $def ) {
 	    fingers => [ $fingers && @$fingers ? @$fingers : () ],
 	    keys    => [ $keys && @$keys ? @$keys : () ]
 	  } => $parser->{target};
-	push( @chordnames, $name );
 
 	# Also store the chord info under a neutral name so it can be
 	# found when other note name systems are used.
