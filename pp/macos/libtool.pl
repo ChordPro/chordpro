@@ -3,8 +3,8 @@
 # Author          : Johan Vromans
 # Created On      : Tue Sep 15 15:59:04 1992
 # Last Modified By: Johan Vromans
-# Last Modified On: Sat Apr 11 21:51:55 2026
-# Update Count    : 38
+# Last Modified On: Fri Jan  1 13:03:32 2027
+# Update Count    : 39
 # Status          : Unknown, Use with caution!
 
 ################ Common stuff ################
@@ -65,7 +65,7 @@ my @libs = qw( libpng16 libjpeg libtiff-4 liblzma
 
 if ( $needwebp ) {
     push( @libs, "libwebp", "libwebpdemux" );
-    push( @libs, "libsharpyuv" ) if Alien::wxWidgets->version >= 3.003;
+    push( @libs, "libsharpyuv" ) if Alien::wxWidgets->version >= 3.002;
 }
 
 my %libs;
