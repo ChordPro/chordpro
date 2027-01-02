@@ -295,6 +295,8 @@ t/141_chords.t
 t/142_chords.t
 t/143_chords.t
 t/144_chords.t
+t/145_tuning.t
+t/146_chordnames.t
 t/150_fonts.t
 t/151_fonts.t
 t/152_fonts.t
@@ -353,6 +355,7 @@ t/806_pages.t
 t/807_pages.t
 t/808_pages.t
 t/809_pages.t
+t/810_pdf_release.t
 t/a2crd/t001.cho
 t/a2crd/t001.crd
 t/a2crd/t002.cho

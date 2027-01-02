@@ -7,6 +7,10 @@
 
     - (Wx) If no config folder was found, create one. Fixes #723.
 
+    - Timmy Wright contributed a fix for a significant memory leak. Thanks!
+
+    - He also fixed some other, minor issues.
+
     - Fix issue #724.
 
 6.111.1 2026-12-15
