@@ -19,7 +19,7 @@ my $mv =
     'HarfBuzz::Shaper'		   => 0.026, # Text::Layout
     'String::Interpolate::Named'   => 1.060,
      # 'SVGPDF'			   => 1.001,
-    'Text::Layout'		   => 0.045,
+    'Text::Layout'		   => 0.046,
 
     'Data::Printer'		   => 1.001001,
     'File::Copy'		   => 2.32, # Core
